@@ -3,7 +3,7 @@
 - All byte stream classes are descended from InputStream and OutputStream.
 
 ## Byte stream classes
-* java.io.InputStream (implements java.io.Closeable)
+**java.io.InputStream (implements java.io.Closeable)**
 * java.io.ByteArrayInputStream
 * java.io.FileInputStream
 * java.io.FilterInputStream
@@ -15,11 +15,9 @@
 * java.io.PipedInputStream
 * java.io.SequenceInputStream
 * java.io.StringBufferInputStream
-* java.io.ObjectInputStream.GetField
-* java.io.ObjectOutputStream.PutField
-* java.io.ObjectStreamClass (implements java.io.Serializable)
-* java.io.ObjectStreamField (implements java.lang.Comparable<T>)
-* java.io.OutputStream (implements java.io.Closeable, java.io.Flushable)
+
+**java.io.OutputStream (implements java.io.Closeable, java.io.Flushable)**
+
 * java.io.ByteArrayOutputStream
 * java.io.FileOutputStream
 * java.io.FilterOutputStream
