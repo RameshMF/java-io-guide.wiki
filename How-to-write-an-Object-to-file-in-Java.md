@@ -55,3 +55,4 @@ public class ObjectOutputStreamExample {
 ## Reference
 https://docs.oracle.com/javase/8/docs/api/java/io/FileOutputStream.html
 https://docs.oracle.com/javase/8/docs/api/java/io/ObjectOutputStream.html
+https://docs.oracle.com/javase/8/docs/api/java/io/Serializable.html
