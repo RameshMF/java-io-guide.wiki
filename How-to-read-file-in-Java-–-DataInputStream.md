@@ -26,9 +26,9 @@ public class DataInputStreamExample {
 	      char k = (char) bt;  
 	      System.out.print(k+"-");  
 	    }  
-		} catch (IOException e) {
-			e.printStackTrace();
-		}
+	    } catch (IOException e) {
+		e.printStackTrace();
+	    }
 	}
 }
 ```
