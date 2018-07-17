@@ -1,8 +1,8 @@
-1. Overview
+## 1. Overview
 In this example, we will use BufferedInputStream class to read file.
 The BufferedInputStream class is used to read information from stream. It internally uses buffer mechanism to make the performance fast.
 
-2. Example
+## 2. Read File using BufferedInputStream Example
 ```java
 package com.javaguides.javaio.fileoperations.examples;
 
@@ -24,6 +24,6 @@ public class BufferedInputStreamExample {
 	}
 }
 ```
-## Reference
+## 3. Reference
 https://docs.oracle.com/javase/8/docs/api/java/io/BufferedInputStream.html
 https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html
