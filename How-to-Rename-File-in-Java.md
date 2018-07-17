@@ -7,7 +7,7 @@ Java comes with renameTo() method to rename a file. However , this method is rea
 1. Create a file named "sample.txt" in directory "C:/workspace".
 2. Create File class object by passing file absolute location path "C:/workspace/sample.txt".
 3. We need to passs new abstract pathname to renameTo() method to rename the file.
-4. delete() method returns true if and only if the renaming succeeded; false otherwise.
+4. renameTo() method returns true if and only if the renaming succeeded; false otherwise.
 5. Observe the directory whether the file is renamed or not.
 ```java
 import java.io.File;
