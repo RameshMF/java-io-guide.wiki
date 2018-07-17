@@ -27,7 +27,6 @@ public class BufferedReaderExample {
 }
 ```
 Let's write examples to read file line by line.
-Prefer line by line example over character by character reading the file.
 
 ```java
 package com.javaguides.javaio.fileoperations.examples;
