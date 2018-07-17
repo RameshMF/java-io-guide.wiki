@@ -5,11 +5,10 @@ java.io.File class can be used to create a new File in Java. When we initialize 
 File _createNewFile()_ method returns true if new file is created and false if file already exists. This method also throws java.io.IOException when it’s not able to create the file. The files created is empty and of zero bytes.
 
 ## Create File Example
-1. Create a file named "sample.txt" in directory "C://workspace'.
-2. Create File class object by passing file absolute location path.
-3. call createNewFile() method of file object to create new file named "sample.txt" file in directory "C://workspace"
-4. File _createNewFile()_ method returns true if new file is created and false if file already exists. This method also throws java.io.IOException when it’s not able to create the file. The files created is empty and of zero bytes.
-5. Observe the directory whether file is created or not.
+1. Create File class object by passing file absolute location path "C://workspace/sample.txt"
+2. call createNewFile() method of file object to create new file named "sample.txt" file in directory "C://workspace"
+3. File _createNewFile()_ method returns true if new file is created and false if file already exists. This method also throws java.io.IOException when it’s not able to create the file. The files created is empty and of zero bytes.
+4. Observe the directory whether file is created or not.
 
 ```java
 package com.javaguides.javaio.fileoperations.fileexamples;
