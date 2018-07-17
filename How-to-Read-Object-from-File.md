@@ -1,10 +1,11 @@
+## Overview
 In this example, we will use ObjectInputStream Class to read employee object to file.
 
 The deserialization process is quite similar with the serialization, you need to use ObjectInputStream to read the content of the file and convert it back to a Java object.
 
 We can also read String, Arrays, Integer and Date from file using ObjectInputStream class because these classes are internally implements _java.io.Serializable_ interface.
 
-Read Object from File Example
+## Read Object from File Example
 1. Let's first create Employee class and which implements java.io.Serializable interface.
 ```java
 class Employee implements Serializable {
