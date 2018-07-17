@@ -24,8 +24,8 @@ public class RenameFileExample {
 
 	// Renames the file denoted by this abstract pathname.
 	public static void renameFile() {
-		File file = new File("C:/workspace/java-io-guide/sample.txt");
-		boolean hasRename = file.renameTo(new File("C:/workspace/java-io-guide/sample2.txt"));
+		File file = new File("C:/workspace/sample.txt");
+		boolean hasRename = file.renameTo(new File("C:/workspace/sample2.txt"));
 		if (hasRename) {
 			LOGGER.info("File rename successful");
 		} else {
