@@ -12,7 +12,7 @@ Object Streams Overview
 
 * The method _writeObject_ is used to write an object to the stream. Any object, including Strings and arrays, is written with writeObject. Multiple objects or primitives can be written to the stream. The objects must be read back from the corresponding ObjectInputstream with the same types and in the same order as they were written. 
 
-## ObjectOutputStream Class Example
+### ObjectOutputStream Class Example
 In this ObjectOutputStreamExample, we are going to serialize the object of Employee class. The writeObject() method of ObjectOutputStream class provides the functionality to serialize the object. We are saving the state of the object in the file named employees.txt. Let's create a class Employee which implements the Serializable interface.
 ```java
 package com.javaguides.javaio.fileoperations.examples;
@@ -75,9 +75,9 @@ class Employee implements Serializable {
 
 - Only objects that support the java.io.Serializable or java.io.Externalizable interface can be read from streams. 
 
-The method _readObject_ is used to read an object from the stream. Java's safe casting should be used to get the desired type. In Java, strings and arrays are objects and are treated as objects during serialization. When read they need to be cast to the expected type. 
+- The method _readObject_ is used to read an object from the stream. Java's safe casting should be used to get the desired type. In Java, strings and arrays are objects and are treated as objects during serialization. When read they need to be cast to the expected type. 
 
-Primitive data types can be read from the stream using the appropriate method on DataInput. 
+- Primitive data types can be read from the stream using the appropriate method on DataInput. 
 ### ObjectInputStream Class Example
 For example to read from a stream as written by the example in ObjectOutputStream: 
 
