@@ -1,4 +1,4 @@
-## _file.createNewFile()_ method Overview
+## Overview
 
 java.io.File class can be used to create a new File in Java. When we initialize _File_ object, we provide the file name and then we can call createNewFile() method to create new file in Java.
 
