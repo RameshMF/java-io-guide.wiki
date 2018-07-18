@@ -9,6 +9,11 @@ package com.javaguides.javaio.fileoperations.fileexamples;
 
 import java.io.File;
 
+/**
+ * This Java program demonstrates how to get file extension in Java example.
+ * @author javaguides.net
+ */
+
 public class GetFileExtensionExample {
 	private static String getFileExtension(File file) {
 		String fileName = file.getName();
