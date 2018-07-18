@@ -14,6 +14,11 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
+/**
+ * This Java program demonstrates how to read file in Java – DataInputStream.
+ * @author javaguides.net
+ */
+
 public class DataInputStreamExample {
 	public static void main(String[] args) {
 		try(InputStream input = new FileInputStream("C:/sample.txt");  
