@@ -15,6 +15,11 @@ import java.io.File;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+/**
+ * This Java program demonstrates how to rename existing file in Java.
+ * @author javaguides.net
+ */
+
 public class RenameFileExample {
 	private static final Logger LOGGER = LoggerFactory.getLogger(DeleteFileExample.class);
 
