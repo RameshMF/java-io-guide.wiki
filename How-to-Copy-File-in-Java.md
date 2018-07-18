@@ -13,6 +13,11 @@ import java.io.OutputStream;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+/**
+ * This Java program demonstrates how to copy a file in java.
+ * @author javaguides.net
+ */
+
 public class CopyFileExample {
 	private static final Logger LOGGER = LoggerFactory.getLogger(CopyFileExample.class);
 
