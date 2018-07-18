@@ -28,6 +28,11 @@ import java.io.Writer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+/**
+ * This Java program demonstrates how to append content to existing file contents.
+ * @author javaguides.net
+ */
+
 public class AppendFileExample {
 	
 	private static final Logger LOGGER = LoggerFactory
