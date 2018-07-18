@@ -35,6 +35,12 @@ Let's create employees.txt file under some directory.
 Write code to write employee object to file employees.txt.
 
 ```java
+
+/**
+ * This Java program demonstrates how to write object in file.
+ * @author javaguides.net
+ */
+
 public class ObjectOutputStreamExample {
 
 	public static void main(String[] args) {
