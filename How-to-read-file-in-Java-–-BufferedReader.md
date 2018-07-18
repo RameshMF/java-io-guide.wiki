@@ -12,6 +12,11 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
 
+/**
+ * This Java program demonstrates how to read file in Java – BufferedReader.
+ * @author javaguides.net
+ */
+
 public class BufferedReaderExample {
 	public static void main(String[] args) {
 		try (FileReader fr = new FileReader("C:/workspace/java-io-guide/sample.txt"); 
@@ -34,6 +39,11 @@ package com.javaguides.javaio.fileoperations.examples;
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
+
+/**
+ * This Java program demonstrates how to to read file line by line.
+ * @author javaguides.net
+ */
 
 public class BufferedReaderExample {
 	public static void main(String[] args) {
