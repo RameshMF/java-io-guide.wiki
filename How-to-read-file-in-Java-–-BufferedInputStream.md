@@ -10,6 +10,11 @@ import java.io.BufferedInputStream;
 import java.io.FileInputStream;
 import java.io.IOException;
 
+/**
+ * This Java program demonstrates how to read file in Java using BufferedInputStream.
+ * @author javaguides.net
+ */
+
 public class BufferedInputStreamExample {
 	public static void main(String[] args) {
 		try( FileInputStream fin=new FileInputStream("D:\\testout.txt");    
