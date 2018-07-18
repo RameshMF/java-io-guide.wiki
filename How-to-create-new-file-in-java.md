@@ -19,6 +19,11 @@ import java.io.IOException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+/**
+ * This Java program demonstrates how to create new file in Java.
+ * @author javaguides.net
+ */
+
 public class CreateFileExample {
 	private static final Logger LOGGER = LoggerFactory
 			.getLogger(CreateFileExample.class);
