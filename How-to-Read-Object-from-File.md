@@ -32,6 +32,12 @@ class Employee implements Serializable {
 ```
 Let'employees.txt file under some directory write employee object into file using ObjectOutputStream class.
 ```java
+
+/**
+ * This Java program demonstrates how to read object from file.
+ * @author javaguides.net
+ */
+
 public class ObjectInputStreamExample {
 	public static void main(String[] args) {
 		try (ObjectInputStream in = new ObjectInputStream(new FileInputStream("employees.txt"))) {
