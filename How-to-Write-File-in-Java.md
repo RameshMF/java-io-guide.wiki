@@ -13,6 +13,11 @@ import java.io.IOException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+/**
+ * This Java program demonstrates how to write file in Java.
+ * @author javaguides.net
+ */
+
 public class WriteFileExample {
 	private static final Logger LOGGER = LoggerFactory.getLogger(WriteFileExample.class);
 
