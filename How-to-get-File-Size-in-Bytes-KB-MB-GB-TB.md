@@ -9,6 +9,11 @@ In this example, we will write generic method to get file size in bytes, kilobyt
 import java.io.File;
 import java.text.DecimalFormat;
 
+/**
+ * This Java program demonstrates how to get file size in bytes, kilobytes, mega bytes, GB,TB.
+ * @author javaguides.net
+ */
+
 public class FileUtils {
 	/**
      * Given the size of a file outputs as human readable size using SI prefix.
