@@ -14,6 +14,11 @@ import java.io.File;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+/**
+ * This Java program demonstrates how to delete a file in Java.
+ * @author javaguides.net
+ */
+
 public class DeleteFileExample {
 	private static final Logger LOGGER = LoggerFactory
 			.getLogger(DeleteFileExample.class);
