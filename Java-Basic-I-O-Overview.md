@@ -52,3 +52,88 @@ diagram
 
 InputStream Hierarchy
 diagram
+
+<table width="100%" cellspacing="0" cellpadding="5" style="border: 1px solid #aaaaaa;">
+    <tbody><tr><td class="borderRightCell">&nbsp;</td>
+        <td class="borderRightCell" colspan="2">Byte Based</td>
+        <td colspan="2">Character Based</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomRightCell">Input</td>
+        <td class="borderBottomRightCell">Output</td>
+        <td class="borderBottomRightCell">Input</td>
+        <td class="borderBottomCell">Output</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Basic</td>
+        <td class="borderBottomRightCell">InputStream</td>
+        <td class="borderBottomRightCell">OutputStream</td>
+        <td class="borderBottomRightCell">Reader<br>InputStreamReader</td>
+        <td class="borderBottomCell">Writer<br>OutputStreamWriter</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Arrays</td>
+        <td class="borderBottomRightCell">ByteArrayInputStream</td>
+        <td class="borderBottomRightCell">ByteArrayOutputStream</td>
+        <td class="borderBottomRightCell">CharArrayReader</td>
+        <td class="borderBottomCell">CharArrayWriter</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Files</td>
+        <td class="borderBottomRightCell">FileInputStream<br>RandomAccessFile</td>
+        <td class="borderBottomRightCell">FileOutputStream<br>RandomAccessFile</td>
+        <td class="borderBottomRightCell">FileReader</td>
+        <td class="borderBottomCell">FileWriter</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Pipes</td>
+        <td class="borderBottomRightCell">PipedInputStream</td>
+        <td class="borderBottomRightCell">PipedOutputStream</td>
+        <td class="borderBottomRightCell">PipedReader</td>
+        <td class="borderBottomCell">PipedWriter</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Buffering</td>
+        <td class="borderBottomRightCell">BufferedInputStream</td>
+        <td class="borderBottomRightCell">BufferedOutputStream</td>
+        <td class="borderBottomRightCell">BufferedReader</td>
+        <td class="borderBottomCell">BufferedWriter</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Filtering</td>
+        <td class="borderBottomRightCell">FilterInputStream</td>
+        <td class="borderBottomRightCell">FilterOutputStream</td>
+        <td class="borderBottomRightCell">FilterReader</td>
+        <td class="borderBottomCell">FilterWriter</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Parsing</td>
+        <td class="borderBottomRightCell">PushbackInputStream<br>StreamTokenizer</td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomRightCell">PushbackReader<br>LineNumberReader</td>
+        <td class="borderBottomCell">&nbsp;</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Strings</td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomRightCell">StringReader</td>
+        <td class="borderBottomCell">StringWriter</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Data</td>
+        <td class="borderBottomRightCell">DataInputStream</td>
+        <td class="borderBottomRightCell">DataOutputStream</td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomCell"><br></td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Data - Formatted</td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomRightCell">PrintStream</td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomCell">PrintWriter</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Objects</td>
+        <td class="borderBottomRightCell">ObjectInputStream</td>
+        <td class="borderBottomRightCell">ObjectOutputStream</td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomCell">&nbsp;</td>
+    </tr>
+    <tr><td class="borderBottomRightCell">Utilities</td>
+        <td class="borderBottomRightCell">SequenceInputStream<br></td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomRightCell">&nbsp;</td>
+        <td class="borderBottomCell">&nbsp;</td>
+    </tr>
+</tbody></table>
