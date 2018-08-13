@@ -59,5 +59,7 @@ class ByteArrayInputStreamReset {
 ```
 Output:
 ```
-
-This example first reads each character from the stream and prints it as-is in lowercase. It then resets the stream and begins reading again, this time converting each character to uppercase before printing. Here’s the output:
+abc
+ABC
+```
+This example first reads each character from the stream and prints it as-is in lowercase. It then resets the stream and begins reading again, this time converting each character to uppercase before printing.
