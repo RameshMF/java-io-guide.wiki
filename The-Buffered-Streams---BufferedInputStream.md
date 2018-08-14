@@ -24,6 +24,8 @@ The important points about BufferedInputStream are:
 This program is to read file "sample.txt" and print output to console.
 
 The "sample.txt" file contains the below text in it.
+
+Note : This program uses try-with-resources. It requires JDK 7 or later.
 ```
 This is the text content
 ```
