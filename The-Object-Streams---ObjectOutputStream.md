@@ -62,3 +62,5 @@ class Employee implements Serializable {
 	}
 }
 ```
+## Reference
+[ObjectOutputStream Javadoc 8](https://docs.oracle.com/javase/8/docs/api/java/io/ObjectOutputStream.html)
