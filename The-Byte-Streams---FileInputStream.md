@@ -136,5 +136,6 @@ Output:
 There is some content in file 
 newline added to existing file
 ```
-
+## Reference
+[FileInputStream Javadoc 8](https://docs.oracle.com/javase/8/docs/api/java/io/FileInputStream.html)
 
