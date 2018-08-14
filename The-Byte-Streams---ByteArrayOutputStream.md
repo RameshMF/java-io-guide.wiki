@@ -1,7 +1,7 @@
 ByteArrayOutputStream is an implementation of an output stream that uses a byte array as the destination. 
 ## ByteArrayOutputStream Constructors
-* ByteArrayOutputStream() - Creates a new byte array output stream.
-* ByteArrayOutputStream(int size) - Creates a new byte array output stream, with a buffer capacity of the specified size, in bytes.
+* _ByteArrayOutputStream()_ - Creates a new byte array output stream.
+* _ByteArrayOutputStream(int size)_ - Creates a new byte array output stream, with a buffer capacity of the specified size, in bytes.
 
 In the first form of constructor , a buffer of 32 bytes is created. In the second, a buffer is created with a size equal to that specified by numBytes. 
 
@@ -10,15 +10,15 @@ The buffer automatically grows as data is written to it. The data can be retriev
 Closing a _ByteArrayOutputStream_ has no effect. The methods in this class can be called after the stream has been closed without generating an _IOException_.
 
 ## ByteArrayOutputStream Methods
-* void 	close() - Closing a ByteArrayOutputStream has no effect.
-* void 	reset() - Resets the count field of this byte array output stream to zero, so that all currently accumulated output in the output stream is discarded.
-* int 	size() - Returns the current size of the buffer.
-* byte[] 	toByteArray() - Creates a newly allocated byte array.
-* String 	toString() - Converts the buffer's contents into a string decoding bytes using the platform's default character set.
-* String 	toString(String charsetName) - Converts the buffer's contents into a string by decoding the bytes using the named charset.
-* void 	write(byte[] b, int off, int len) - Writes len bytes from the specified byte array starting at offset off to this byte array output stream.
-* void 	write(int b) - Writes the specified byte to this byte array output stream.
-* void 	writeTo(OutputStream out) - Writes the complete contents of this byte array output stream to the specified output stream argument, as if by calling the output stream's write method using out.write(buf, 0, count).
+* _void 	close()_ - Closing a ByteArrayOutputStream has no effect.
+* _void 	reset()_ - Resets the count field of this byte array output stream to zero, so that all currently accumulated output in the output stream is discarded.
+* _int 	size()_ - Returns the current size of the buffer.
+* _byte[] 	toByteArray()_ - Creates a newly allocated byte array.
+* _String 	toString()_ - Converts the buffer's contents into a string decoding bytes using the platform's default character set.
+* _String 	toString(String charsetName)_ - Converts the buffer's contents into a string by decoding the bytes using the named charset.
+* _void 	write(byte[] b, int off, int len)_ - Writes len bytes from the specified byte array starting at offset off to this byte array output stream.
+* _void 	write(int b)_ - Writes the specified byte to this byte array output stream.
+* _void 	writeTo(OutputStream out)_ - Writes the complete contents of this byte array output stream to the specified output stream argument, as if by calling the output stream's write method using out.write(buf, 0, count).
 
 ## ByteArrayOutputStream Example
 Let's write an example to demonstrate usage of ByteArrayOutputStream class.This program uses try-with-resources. It requires JDK 7 or later.
