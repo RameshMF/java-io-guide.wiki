@@ -54,4 +54,4 @@ public class BufferedOutputStreamExample {
 }
 ```
 ## Reference
-[BufferedOutputStream](https://docs.oracle.com/javase/8/docs/api/java/io/BufferedOutputStream.html)
+[BufferedOutputStream Javadoc 8](https://docs.oracle.com/javase/8/docs/api/java/io/BufferedOutputStream.html)
