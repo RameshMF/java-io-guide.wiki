@@ -67,3 +67,5 @@ To an OutputStream()
 Doing a reset
 XXX
 ```
+## Reference
+[ByteArrayOutputStream Javadoc 8](https://docs.oracle.com/javase/8/docs/api/java/io/ByteArrayOutputStream.html)
