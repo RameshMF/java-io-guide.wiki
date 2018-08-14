@@ -6,7 +6,7 @@ Java application generally uses the data output stream to write data that can la
 * _DataOutputStream(OutputStream out)_ - Creates a new data output stream to write data to the specified underlying output stream.
 
 ## DataOutputStream Methods
-* * void 	flush() - Flushes this data output stream.
+* _void 	flush()_ - Flushes this data output stream.
 * _int 	size()_ - Returns the current value of the counter written, the number of bytes written to this data output stream so far.
 * _void 	write(byte[] b, int off, int len)_ - Writes len bytes from the specified byte array starting at offset off to the underlying output stream.
 * _void 	write(int b)_ - Writes the specified byte (the low eight bits of the argument b) to the underlying output stream.
