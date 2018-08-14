@@ -2,18 +2,18 @@ ByteArrayInputStream is an implementation of an input stream that uses a byte ar
 
 ## ByteArrayInputStream Constructors
 
-* ByteArrayInputStream(byte[] buf) - Creates a ByteArrayInputStream so that it uses buf as its buffer array.
-* ByteArrayInputStream(byte[] buf, int offset, int length) - Creates ByteArrayInputStream that uses buf as its buffer array.
+* _ByteArrayInputStream(byte[] buf)_ - Creates a ByteArrayInputStream so that it uses buf as its buffer array.
+* _ByteArrayInputStream(byte[] buf, int offset, int length)_ - Creates ByteArrayInputStream that uses buf as its buffer array.
 
 ## ByteArrayInputStream Methods
-* int 	available() - Returns the number of remaining bytes that can be read (or skipped over) from this input stream.
-* void 	close() - Closing a ByteArrayInputStream has no effect.
-* void 	mark(int readAheadLimit) - Set the current marked position in the stream.
-* boolean 	markSupported() - Tests if this InputStream supports mark/reset.
-* int 	read() - Reads the next byte of data from this input stream.
-* int 	read(byte[] b, int off, int len) - Reads up to len bytes of data into an array of bytes from this input stream.
-* void 	reset() - Resets the buffer to the marked position.
-* long 	skip(long n) - Skips n bytes of input from this input stream.
+* _int 	available()_ - Returns the number of remaining bytes that can be read (or skipped over) from this input stream.
+* _void 	close()_ - Closing a ByteArrayInputStream has no effect.
+* _void 	mark(int readAheadLimit)_ - Set the current marked position in the stream.
+* _boolean 	markSupported()_ - Tests if this InputStream supports mark/reset.
+* _int 	read()_ - Reads the next byte of data from this input stream.
+* _int 	read(byte[] b, int off, int len)_ - Reads up to len bytes of data into an array of bytes from this input stream.
+* _void 	reset()_ - Resets the buffer to the marked position.
+* _long 	skip(long n)_ - Skips n bytes of input from this input stream.
 
 The _close( )_ method has no effect on a ByteArrayInputStream. Therefore, it is not necessary to call close( ) on a ByteArrayInputStream, but doing so is not an error.
 
