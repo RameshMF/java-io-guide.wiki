@@ -10,16 +10,16 @@ In general, a Writer sends its output immediately to the underlying character or
 ```
 
 ## BufferedWriter class Constructors
-BufferedWriter(Writer out) - Creates a buffered character-output stream that uses a default-sized output buffer.
-BufferedWriter(Writer out, int sz) - Creates a new buffered character-output stream that uses an output buffer of the given size.
+* _BufferedWriter(Writer out)_ - Creates a buffered character-output stream that uses a default-sized output buffer.
+* _BufferedWriter(Writer out, int sz)_ - Creates a new buffered character-output stream that uses an output buffer of the given size.
 
 ## BufferedWriter class Methods
-* void 	close() - Closes the stream, flushing it first.
-* void 	flush() - Flushes the stream.
-* void 	newLine() - Writes a line separator.
-* void 	write(char[] cbuf, int off, int len) - Writes a portion of an array of characters.
-* void 	write(int c) - Writes a single character.
-* void 	write(String s, int off, int len) - Writes a portion of a String.
+* _void 	close()_ - Closes the stream, flushing it first.
+* _void 	flush()_ - Flushes the stream.
+* _void 	newLine()_ - Writes a line separator.
+* _void 	write(char[] cbuf, int off, int len)_ - Writes a portion of an array of characters.
+* _void 	write(int c)_ - Writes a single character.
+* _void 	write(String s, int off, int len)_ - Writes a portion of a String.
 
 ## BufferedWriter class Example
 Let's see the simple example of writing the data to a text file sample.txt using Java BufferedWriter.
