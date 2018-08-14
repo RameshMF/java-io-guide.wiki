@@ -5,13 +5,13 @@ For adding the buffer in an OutputStream, use the BufferedOutputStream class. Le
 OutputStream os= new BufferedOutputStream(new FileOutputStream("sample.txt"));  
 ```
 ## BufferedOutputStream class Constructors
-BufferedOutputStream(OutputStream out) - Creates a new buffered output stream to write data to the specified underlying output stream.
-BufferedOutputStream(OutputStream out, int size) - Creates a new buffered output stream to write data to the specified underlying output stream with the specified buffer size.
+* _BufferedOutputStream(OutputStream out)_ - Creates a new buffered output stream to write data to the specified underlying output stream.
+* _BufferedOutputStream(OutputStream out, int size)_ - Creates a new buffered output stream to write data to the specified underlying output stream with the specified buffer size.
 
 ## BufferedOutputStream class Methods
-* void 	flush() - Flushes this buffered output stream.
-* void 	write(byte[] b, int off, int len) - Writes len bytes from the specified byte array starting at offset off to this buffered output stream.
-* void 	write(int b) - Writes the specified byte to this buffered output stream.
+* _void 	flush()_ - Flushes this buffered output stream.
+* _void 	write(byte[] b, int off, int len)_ - Writes len bytes from the specified byte array starting at offset off to this buffered output stream.
+* _void 	write(int b)_ - Writes the specified byte to this buffered output stream.
 
 ## BufferedOutputStream class Example
 This program uses below text content as input and write to file named "sample.txt".
