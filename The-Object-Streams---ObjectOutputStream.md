@@ -7,8 +7,8 @@
 * The method _writeObject_ is used to write an object to the stream. Any object, including Strings and arrays, is written with writeObject. Multiple objects or primitives can be written to the stream. The objects must be read back from the corresponding ObjectInputstream with the same types and in the same order as they were written. 
 
 ## ObjectOutputStream class Constructors
-* protected 	ObjectOutputStream() - Provide a way for subclasses that are completely reimplementing ObjectOutputStream to not have to allocate private data just used by this implementation of ObjectOutputStream.
-* ObjectOutputStream(OutputStream out) - Creates an ObjectOutputStream that writes to the specified OutputStream.
+* _protected 	ObjectOutputStream()_ - Provide a way for subclasses that are completely reimplementing ObjectOutputStream to not have to allocate private data just used by this implementation of ObjectOutputStream.
+* _ObjectOutputStream(OutputStream out)_ - Creates an ObjectOutputStream that writes to the specified OutputStream.
 
 ## ObjectOutputStream class Example
 In this ObjectOutputStreamExample, we are going to serialize the object of _Employee_ class. The _writeObject()_ method of _ObjectOutputStream_ class provides the functionality to serialize the object. We are saving the state of the object in the file named _employees.txt_. Let's create a class Employee which implements the _Serializable_ interface.
