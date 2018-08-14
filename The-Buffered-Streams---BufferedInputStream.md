@@ -58,3 +58,6 @@ Output:
 ```
 This is the text content
 ``` 
+
+## Reference
+[BufferedInputStream](https://docs.oracle.com/javase/8/docs/api/java/io/BufferedInputStream.html)
