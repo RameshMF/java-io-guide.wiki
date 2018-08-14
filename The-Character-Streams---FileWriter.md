@@ -4,18 +4,18 @@ FileWriter is convenience class for writing character files. The constructors of
 FileWriter is meant for writing streams of characters. For writing streams of raw bytes, consider using a FileOutputStream.
 
 ## FileWriter Constructors
-* FileWriter(File file) - Constructs a FileWriter object given a File object.
-* FileWriter(File file, boolean append) - Constructs a FileWriter object given a File object.
-* FileWriter(FileDescriptor fd) - Constructs a FileWriter object associated with a file descriptor.
-* FileWriter(String fileName) - Constructs a FileWriter object given a file name.
-* FileWriter(String fileName, boolean append) - Constructs a FileWriter object given a file name with a boolean indicating whether or not to append the data written.
+* _FileWriter(File file)_ - Constructs a FileWriter object given a File object.
+* _FileWriter(File file, boolean append)_ - Constructs a FileWriter object given a File object.
+* _FileWriter(FileDescriptor fd)_ - Constructs a FileWriter object associated with a file descriptor.
+* _FileWriter(String fileName)_ - Constructs a FileWriter object given a file name.
+* _FileWriter(String fileName, boolean append)_ - Constructs a FileWriter object given a file name with a boolean indicating whether or not to append the data written.
 
 ## FileWriter class Methods
-* void write(String text) - It is used to write the string into FileWriter.
-* void write(char c) - It is used to write the char into FileWriter.
-* void write(char[] c) - It is used to write char array into FileWriter.
-* void flush() - It is used to flushes the data of FileWriter.
-* void close() - It is used to close the FileWriter.
+* _void write(String text)_ - It is used to write the string into FileWriter.
+* _void write(char c)_ - It is used to write the char into FileWriter.
+* _void write(char[] c)_ - It is used to write char array into FileWriter.
+* _void flush()_ - It is used to flushes the data of FileWriter.
+* _void close()_ - It is used to close the FileWriter.
 
 ## FileWriter class Example
 FileWriter is meant for writing streams of characters so provide input for below program is character string like:
