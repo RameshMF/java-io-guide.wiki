@@ -6,7 +6,7 @@ FileReader is meant for reading streams of characters. For reading streams of ra
 * FileReader(FileDescriptor fd) - Creates a new FileReader, given the FileDescriptor to read from.
 * FileReader(String fileName) - Creates a new FileReader, given the name of the file to read from.
 
-FileReader Class Methods
+## FileReader Class Methods
 * int read() - It is used to return a character in ASCII form. It returns -1 at the end of file.
 * void close() - It is used to close the FileReader class.
 
