@@ -2,9 +2,9 @@ The FileInputStream class creates an InputStream that you can use to read bytes 
 It is used for reading byte-oriented data (streams of raw bytes) such as image data, audio, video etc. You can also read character-stream data. But, for reading streams of characters, it is recommended to use FileReader class.
 
 ## FileInputStream Class Constructor
-1. FileInputStream(File file) - Creates a FileInputStream by opening a connection to an actual file, the file named by the File object file in the file system.
-1. FileInputStream(FileDescriptor fdObj) - Creates a FileInputStream by using the file descriptor fdObj, which represents an existing connection to an actual file in the file system.
-1. FileInputStream(String name) - Creates a FileInputStream by opening a connection to an actual file, the file named by the path name name in the file system.
+1. _FileInputStream(File file)_ - Creates a FileInputStream by opening a connection to an actual file, the file named by the File object file in the file system.
+1. _FileInputStream(FileDescriptor fdObj)_ - Creates a FileInputStream by using the file descriptor fdObj, which represents an existing connection to an actual file in the file system.
+1. _FileInputStream(String name)_ - Creates a FileInputStream by opening a connection to an actual file, the file named by the path name name in the file system.
 
 From above constructors, two commonly used constructors are shown here:
 ```java
@@ -20,15 +20,15 @@ File f = new File("/execute.bat");
 FileInputStream f1 = new FileInputStream(f);
 ```
 ## FileInputStream APIs/Methods
-* int 	available() - Returns an estimate of the number of remaining bytes that can be read (or skipped over) from this input stream without blocking by the next invocation of a method for this input stream.
-* void 	close() - Closes this file input stream and releases any system resources associated with the stream.
-* protected void 	finalize() - Ensures that the close method of this file input stream is called when there are no more references to it.
-* FileChannel 	getChannel() - Returns the unique FileChannel object associated with this file input stream.
-* FileDescriptor 	getFD() - Returns the FileDescriptor object that represents the connection to the actual file in the file system being used by this FileInputStream.
-* int 	read() - Reads a byte of data from this input stream.
-* int 	read(byte[] b) - Reads up to b.length bytes of data from this input stream into an array of bytes.
-* int 	read(byte[] b, int off, int len) - Reads up to len bytes of data from this input stream into an array of bytes.
-* long 	skip(long n) - Skips over and discards n bytes of data from the input stream.
+* _int 	available()_ - Returns an estimate of the number of remaining bytes that can be read (or skipped over) from this input stream without blocking by the next invocation of a method for this input stream.
+* _void 	close()_ - Closes this file input stream and releases any system resources associated with the stream.
+* _protected void 	finalize()_ - Ensures that the close method of this file input stream is called when there are no more references to it.
+* _FileChannel 	getChannel()_ - Returns the unique FileChannel object associated with this file input stream.
+* _FileDescriptor 	getFD()_ - Returns the FileDescriptor object that represents the connection to the actual file in the file system being used by this FileInputStream.
+* _int 	read()_ - Reads a byte of data from this input stream.
+* _int 	read(byte[] b)_ - Reads up to b.length bytes of data from this input stream into an array of bytes.
+* _int 	read(byte[] b, int off, int len)_ - Reads up to len bytes of data from this input stream into an array of bytes.
+* _long 	skip(long n)_ - Skips over and discards n bytes of data from the input stream.
 
 ## Demonstrate FileInputStream Example
 In this example demonstrate the usage of few important methods of FileInputStream class.
