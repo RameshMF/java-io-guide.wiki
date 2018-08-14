@@ -1,5 +1,7 @@
 Reads text from a character-input stream, buffering characters so as to provide for the efficient reading of characters, arrays, and lines. 
 
+_BufferedInputStream_ class is used to read buffered byte stream that is raw byte. _BufferedReader_ class is used to read character stream.
+
 In general, each read request made of a Reader causes a corresponding read request to be made of the underlying character or byte stream. It is therefore advisable to wrap a BufferedReader around any Reader whose _read()_ operations may be costly, such as FileReaders and InputStreamReaders. For example, 
 ```java
  BufferedReader in = new BufferedReader(new FileReader("foo.in"));
