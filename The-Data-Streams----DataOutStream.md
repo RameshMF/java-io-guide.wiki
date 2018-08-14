@@ -59,3 +59,5 @@ public class DataOutputStreamExample {
 	}
 }
 ```
+## Reference
+[DataOutStream](https://docs.oracle.com/javase/8/docs/api/java/io/DataOutStream.html)
