@@ -63,3 +63,6 @@ abc
 ABC
 ```
 This example first reads each character from the stream and prints it as-is in lowercase. It then resets the stream and begins reading again, this time converting each character to uppercase before printing.
+
+## Reference
+[ByteArrayInputStream Javadoc 8](https://docs.oracle.com/javase/8/docs/api/java/io/ByteArrayInputStream.html)
