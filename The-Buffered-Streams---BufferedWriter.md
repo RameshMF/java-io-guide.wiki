@@ -47,3 +47,5 @@ public class BufferedWriterExample {
 	}
 }
 ```
+## Reference
+[BufferedWriter Javadoc 8](https://docs.oracle.com/javase/8/docs/api/java/io/BufferedWriter.html)
