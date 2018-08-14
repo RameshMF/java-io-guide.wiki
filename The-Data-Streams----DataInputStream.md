@@ -55,3 +55,5 @@ T-h-e-r-e- -i-s- -s-o-m-e- -c-o-n-t-e-n-t- -i-n- -f-i-l-e- -
 -n-e-w-l-i-n-e- -a-d-d-e-d- -t-o- -e-x-i-s-t-i-n-g- -f-i-l-e-
 -
 ```
+## Reference
+[DataInputStream](https://docs.oracle.com/javase/8/docs/api/java/io/DataInputStream.html)
