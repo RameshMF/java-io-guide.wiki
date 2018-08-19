@@ -10,7 +10,7 @@
 
 - Primitive data types can be read from the stream using the appropriate method on DataInput. 
 
-ObjectInputStream class Constructors
+## ObjectInputStream class Constructors
 * _protected 	ObjectInputStream()_ - Provide a way for subclasses that are completely reimplementing ObjectInputStream to not have to allocate private data just used by this implementation of ObjectInputStream.
 * _ObjectInputStream(InputStream in)_ - Creates an ObjectInputStream that reads from the specified InputStream.
 
