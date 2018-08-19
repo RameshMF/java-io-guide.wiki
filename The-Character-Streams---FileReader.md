@@ -35,7 +35,7 @@ class FileReaderDemo {
 }
 ```
 Note that this program reads its own source file, which must be in the current directory and produces below output:
-```
+```java
 package com.javaguides.javaio.book;
 
 import java.io.FileReader;
